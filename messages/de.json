@@ -1,0 +1,300 @@
+{
+  "header": {
+    "company": "Playa Cala Santanyí",
+    "services": "Dienstleistungen",
+    "projects": "Projekte",
+    "calculator": "Rechner",
+    "contact": "Kontakt",
+    "clientPortal": "Kundenportal"
+  },
+  "hero": {
+    "badge": "Echtzeit-Überwachungssystem",
+    "title": "Wir bauen Räume,",
+    "titleHighlight": "die Generationen überdauern",
+    "description": "Renovierungen, Neubauten und Sanierungen auf Mallorca. Mit vollständiger Transparenz und digitaler Überwachung Ihres Projekts.",
+    "ctaPrimary": "Kostenvoranschlag berechnen",
+    "ctaSecondary": "Projekte ansehen",
+    "stats": {
+      "projects": "Projekte",
+      "satisfaction": "Zufriedenheit",
+      "years": "Jahre"
+    }
+  },
+  "services": {
+    "badge": "Was Wir Tun",
+    "title": "Unsere Dienstleistungen",
+    "description": "Komplette Baulösungen mit digitaler Überwachung in jeder Phase",
+    "items": {
+      "reforms": {
+        "title": "Komplette Renovierungen",
+        "description": "Vollständige Transformation Ihres Zuhauses mit individuellem Design",
+        "process": ["Design", "Kostenvoranschlag", "Bauarbeiten", "Übergabe"],
+        "from": "Ab"
+      },
+      "kitchens": {
+        "title": "Küchen und Bäder",
+        "description": "Funktionale Räume mit den neuesten Trends",
+        "process": ["Vermessung", "3D-Design", "Ausführung", "Installation"],
+        "from": "Ab"
+      },
+      "facades": {
+        "title": "Fassaden",
+        "description": "Außenrenovierung mit hochwertigen Materialien",
+        "process": ["Inspektion", "Projekt", "Genehmigungen", "Bauarbeiten"],
+        "from": "Ab"
+      },
+      "newConstruction": {
+        "title": "Neubau",
+        "description": "Ihr Projekt von Grund auf mit digitaler Überwachung",
+        "process": ["Projekt", "Genehmigungen", "Bau", "Übergabe"],
+        "from": "Ab"
+      },
+      "rehabilitation": {
+        "title": "Sanierung",
+        "description": "Wir sanieren Gebäude unter Beibehaltung ihrer Essenz",
+        "process": ["Studie", "Projekt", "Zuschüsse", "Bauarbeiten"],
+        "from": "Ab"
+      }
+    },
+    "seeMore": "Mehr sehen"
+  },
+  "calculator": {
+    "badge": "Intelligenter Rechner",
+    "title": "Geschätztes Budget",
+    "titleHighlight": "in 2 Minuten",
+    "description": "Unverbindlich. Berechnung basierend auf mehr als 50 realen Projekten.",
+    "step": "Schritt",
+    "of": "von",
+    "step1": {
+      "title": "Welche Art von Projekt benötigen Sie?",
+      "options": {
+        "reform": "Komplette Renovierung",
+        "kitchen": "Küche",
+        "bathroom": "Bad",
+        "facade": "Fassade",
+        "newConstruction": "Neubau",
+        "rehabilitation": "Sanierung"
+      }
+    },
+    "step2": {
+      "title": "Wie viele Quadratmeter?",
+      "placeholder": "z.B.: 85",
+      "unit": "Quadratmeter (m²)"
+    },
+    "step3": {
+      "title": "Welches Qualitätsniveau suchen Sie?",
+      "options": {
+        "standard": {
+          "title": "Standard",
+          "description": "Gute Qualität, grundlegende Materialien"
+        },
+        "medium": {
+          "title": "Mittel",
+          "description": "Überlegene Qualität, hochwertige Ausführungen"
+        },
+        "premium": {
+          "title": "Premium",
+          "description": "High-End, ausgewählte Materialien"
+        },
+        "luxury": {
+          "title": "Luxus",
+          "description": "Exklusiv, Designermarken"
+        }
+      }
+    },
+    "step4": {
+      "title": "Irgendwelche Extras? (optional)",
+      "options": {
+        "design": {
+          "title": "Personalisiertes 3D-Design",
+          "description": "+8% des Budgets"
+        },
+        "domotics": {
+          "title": "Domotik / Smart Home",
+          "description": "+3.500€"
+        },
+        "climate": {
+          "title": "Komplette Klimaanlage",
+          "description": "+80€/m²"
+        },
+        "pool": {
+          "title": "Schwimmbad",
+          "description": "+25.000€"
+        }
+      }
+    },
+    "step5": {
+      "title": "Ihr geschätztes Budget",
+      "description": "Basierend auf ähnlichen realen Projekten",
+      "orientative": "Richtpreis",
+      "details": {
+        "projectType": "Projekttyp",
+        "meters": "Meter",
+        "quality": "Qualität",
+        "extras": "Extras",
+        "none": "Keine"
+      },
+      "calculateAnother": "Neu berechnen",
+      "requestDetailed": "Detailliertes Angebot anfordern",
+      "disclaimer": "* Dies ist eine geschätzte Berechnung. Das endgültige Budget kann je nach spezifischen Projekteigenschaften variieren."
+    },
+    "buttons": {
+      "previous": "← Zurück",
+      "next": "Weiter →",
+      "viewBudget": "Budget ansehen →"
+    }
+  },
+  "projects": {
+    "badge": "Portfolio",
+    "title": "Abgeschlossene Projekte",
+    "description": "Entdecken Sie die Transformation jedes Projekts mit echten Ergebnissen",
+    "filters": {
+      "all": "Alle",
+      "reforms": "Renovierungen",
+      "kitchens": "Küchen und Bäder",
+      "facades": "Fassaden",
+      "newConstruction": "Neubau",
+      "rehabilitation": "Sanierung"
+    },
+    "before": "VORHER",
+    "after": "NACHHER",
+    "details": {
+      "surface": "Fläche",
+      "duration": "Dauer",
+      "budget": "Budget"
+    },
+    "seeDetails": "Details ansehen",
+    "items": {
+      "reform1": {
+        "title": "Komplette Renovierung Palma",
+        "duration": "4 Monate"
+      },
+      "kitchen1": {
+        "title": "Moderne Küche Santanyí",
+        "duration": "1 Monat"
+      },
+      "facade1": {
+        "title": "Fassade Gebäude Zentrum",
+        "duration": "2 Monate"
+      },
+      "bathroom1": {
+        "title": "Designer-Bad",
+        "duration": "3 Wochen"
+      },
+      "newConstruction1": {
+        "title": "Neues Haus Cala d'Or",
+        "duration": "10 Monate"
+      },
+      "rehabilitation1": {
+        "title": "Sanierung Finca",
+        "duration": "8 Monate"
+      }
+    }
+  },
+  "clientPortal": {
+    "badge": "Demnächst",
+    "title": "Privates Portal",
+    "titleHighlight": "für Kunden",
+    "description": "Verfolgen Sie Ihre Baustelle in Echtzeit von jedem Gerät aus. Die erste Baufirma auf Mallorca mit einem kompletten digitalen Überwachungssystem.",
+    "features": {
+      "dashboard": {
+        "title": "Echtzeit-Dashboard",
+        "description": "Aktueller Status, % Fertigstellung, nächste Meilensteine"
+      },
+      "photos": {
+        "title": "Fotogalerie",
+        "description": "Tägliche Updates zum Fortschritt"
+      },
+      "documents": {
+        "title": "Online-Dokumente",
+        "description": "Verträge, Rechnungen, Pläne immer zugänglich"
+      },
+      "calendar": {
+        "title": "Gemeinsamer Kalender",
+        "description": "Planung und Termine mit Ihrem Bauleiter"
+      },
+      "chat": {
+        "title": "Direkter Chat",
+        "description": "Sofortige Kommunikation mit dem Team"
+      },
+      "signature": {
+        "title": "Digitale Signatur",
+        "description": "Genehmigung von Änderungen und Dokumenten online"
+      }
+    },
+    "cta": "Frühzeitigen Zugang anfordern",
+    "availability": "Verfügbar für alle Projekte, die ab März 2024 beginnen"
+  },
+  "contact": {
+    "badge": "Kontakt",
+    "title": "Sprechen wir über",
+    "titleHighlight": "Ihr Projekt",
+    "description": "Erste Beratung kostenlos. Unverbindliches Angebot innerhalb von 24-48 Stunden.",
+    "info": {
+      "phone": "Telefon",
+      "email": "E-Mail",
+      "location": "Standort",
+      "locationAddress": "Cala Santanyí, Mallorca\nBalearen, Spanien",
+      "hours": "Öffnungszeiten",
+      "hoursWeekdays": "Mo - Fr: 8:00 - 18:00",
+      "hoursSaturday": "Samstags: 9:00 - 14:00"
+    },
+    "whatsapp": "Schreiben Sie uns auf WhatsApp",
+    "form": {
+      "name": "Vorname",
+      "namePlaceholder": "Ihr Vorname",
+      "surname": "Nachname",
+      "surnamePlaceholder": "Ihr Nachname",
+      "email": "E-Mail",
+      "emailPlaceholder": "ihre@email.com",
+      "phone": "Telefon",
+      "phonePlaceholder": "+49 000 000 0000",
+      "projectType": "Projekttyp",
+      "projectTypePlaceholder": "Auswählen...",
+      "projectTypes": {
+        "reform": "Komplette Renovierung",
+        "kitchen": "Küche",
+        "bathroom": "Bad",
+        "facade": "Fassade",
+        "newConstruction": "Neubau",
+        "rehabilitation": "Sanierung",
+        "other": "Andere"
+      },
+      "message": "Erzählen Sie uns von Ihrem Projekt",
+      "messagePlaceholder": "Beschreiben Sie, was Sie benötigen, Standort, geschätzte Fristen...",
+      "privacy": "Ich akzeptiere die Datenschutzrichtlinie und die Verarbeitung meiner Daten.",
+      "privacyLink": "Datenschutzrichtlinie",
+      "submit": "Anfrage senden",
+      "submitting": "Wird gesendet...",
+      "responseTime": "Garantierte Antwort in weniger als 24 Stunden",
+      "successMessage": "Nachricht gesendet! Wir werden Ihnen innerhalb von 24 Stunden antworten.",
+      "callDirect": "Oder rufen Sie uns direkt an:"
+    }
+  },
+  "footer": {
+    "description": "Bau und Renovierungen auf Mallorca mit digitaler Überwachung. Vollständige Transparenz in jedem Projekt.",
+    "services": "Dienstleistungen",
+    "company": "Unternehmen",
+    "companyLinks": {
+      "about": "Über Uns",
+      "projects": "Projekte",
+      "portal": "Kundenportal",
+      "blog": "Blog",
+      "contact": "Kontakt"
+    },
+    "newsletter": {
+      "title": "Newsletter",
+      "description": "Erhalten Sie Tipps und exklusive Angebote",
+      "placeholder": "ihre@email.com"
+    },
+    "copyright": "Alle Rechte vorbehalten.",
+    "legal": {
+      "terms": "Rechtliche Hinweise",
+      "privacy": "Datenschutz",
+      "cookies": "Cookies"
+    }
+  },
+  "common": {
+    "required": "*"
+  }
+}

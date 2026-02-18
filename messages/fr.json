@@ -1,0 +1,300 @@
+{
+  "header": {
+    "company": "Playa Cala Santanyí",
+    "services": "Services",
+    "projects": "Projets",
+    "calculator": "Calculateur",
+    "contact": "Contact",
+    "clientPortal": "Portail Client"
+  },
+  "hero": {
+    "badge": "Système de suivi en temps réel",
+    "title": "Nous construisons des espaces",
+    "titleHighlight": "qui durent des générations",
+    "description": "Rénovations, nouvelles constructions et réhabilitations à Majorque. Avec une transparence totale et un suivi numérique de votre projet.",
+    "ctaPrimary": "Calculer votre devis",
+    "ctaSecondary": "Voir les projets",
+    "stats": {
+      "projects": "Projets",
+      "satisfaction": "Satisfaction",
+      "years": "Ans"
+    }
+  },
+  "services": {
+    "badge": "Ce Que Nous Faisons",
+    "title": "Nos Services",
+    "description": "Solutions de construction complètes avec suivi numérique à chaque étape",
+    "items": {
+      "reforms": {
+        "title": "Rénovations Complètes",
+        "description": "Transformation complète de votre maison avec design personnalisé",
+        "process": ["Design", "Devis", "Travaux", "Livraison"],
+        "from": "À partir de"
+      },
+      "kitchens": {
+        "title": "Cuisines et Salles de Bains",
+        "description": "Espaces fonctionnels avec les dernières tendances",
+        "process": ["Mesure", "Design 3D", "Exécution", "Installation"],
+        "from": "À partir de"
+      },
+      "facades": {
+        "title": "Façades",
+        "description": "Rénovation extérieure avec matériaux de qualité",
+        "process": ["Inspection", "Projet", "Permis", "Travaux"],
+        "from": "À partir de"
+      },
+      "newConstruction": {
+        "title": "Nouvelle Construction",
+        "description": "Votre projet depuis zéro avec suivi numérique",
+        "process": ["Projet", "Permis", "Construction", "Livraison"],
+        "from": "À partir de"
+      },
+      "rehabilitation": {
+        "title": "Réhabilitation",
+        "description": "Nous réhabilitons les bâtiments en préservant leur essence",
+        "process": ["Étude", "Projet", "Subventions", "Travaux"],
+        "from": "À partir de"
+      }
+    },
+    "seeMore": "Voir plus"
+  },
+  "calculator": {
+    "badge": "Calculateur Intelligent",
+    "title": "Devis Estimé",
+    "titleHighlight": "en 2 Minutes",
+    "description": "Sans engagement. Calcul basé sur plus de 50 projets réels.",
+    "step": "Étape",
+    "of": "sur",
+    "step1": {
+      "title": "Quel type de projet avez-vous besoin?",
+      "options": {
+        "reform": "Rénovation Complète",
+        "kitchen": "Cuisine",
+        "bathroom": "Salle de Bain",
+        "facade": "Façade",
+        "newConstruction": "Nouvelle Construction",
+        "rehabilitation": "Réhabilitation"
+      }
+    },
+    "step2": {
+      "title": "Combien de mètres carrés?",
+      "placeholder": "Ex: 85",
+      "unit": "mètres carrés (m²)"
+    },
+    "step3": {
+      "title": "Quel niveau de qualité recherchez-vous?",
+      "options": {
+        "standard": {
+          "title": "Standard",
+          "description": "Bonne qualité, matériaux de base"
+        },
+        "medium": {
+          "title": "Moyen",
+          "description": "Qualité supérieure, finitions de niveau"
+        },
+        "premium": {
+          "title": "Premium",
+          "description": "Haut de gamme, matériaux sélectionnés"
+        },
+        "luxury": {
+          "title": "Luxe",
+          "description": "Exclusif, marques de design"
+        }
+      }
+    },
+    "step4": {
+      "title": "Des extras? (optionnel)",
+      "options": {
+        "design": {
+          "title": "Design 3D personnalisé",
+          "description": "+8% du budget"
+        },
+        "domotics": {
+          "title": "Domotique / Smart Home",
+          "description": "+3.500€"
+        },
+        "climate": {
+          "title": "Climatisation complète",
+          "description": "+80€/m²"
+        },
+        "pool": {
+          "title": "Piscine",
+          "description": "+25.000€"
+        }
+      }
+    },
+    "step5": {
+      "title": "Votre devis estimé",
+      "description": "Basé sur des projets réels similaires",
+      "orientative": "Prix indicatif",
+      "details": {
+        "projectType": "Type de projet",
+        "meters": "Mètres",
+        "quality": "Qualité",
+        "extras": "Extras",
+        "none": "Aucun"
+      },
+      "calculateAnother": "Calculer un autre",
+      "requestDetailed": "Demander un devis détaillé",
+      "disclaimer": "* Ceci est un calcul estimatif. Le budget final peut varier selon les caractéristiques spécifiques du projet."
+    },
+    "buttons": {
+      "previous": "← Précédent",
+      "next": "Suivant →",
+      "viewBudget": "Voir le devis →"
+    }
+  },
+  "projects": {
+    "badge": "Portfolio",
+    "title": "Projets Réalisés",
+    "description": "Découvrez la transformation de chaque projet avec des résultats réels",
+    "filters": {
+      "all": "Tous",
+      "reforms": "Rénovations",
+      "kitchens": "Cuisines et Salles de Bains",
+      "facades": "Façades",
+      "newConstruction": "Nouvelle Construction",
+      "rehabilitation": "Réhabilitation"
+    },
+    "before": "AVANT",
+    "after": "APRÈS",
+    "details": {
+      "surface": "Surface",
+      "duration": "Durée",
+      "budget": "Budget"
+    },
+    "seeDetails": "Voir les détails",
+    "items": {
+      "reform1": {
+        "title": "Rénovation Complète Palma",
+        "duration": "4 mois"
+      },
+      "kitchen1": {
+        "title": "Cuisine Moderne Santanyí",
+        "duration": "1 mois"
+      },
+      "facade1": {
+        "title": "Façade Bâtiment Centre",
+        "duration": "2 mois"
+      },
+      "bathroom1": {
+        "title": "Salle de Bain Design",
+        "duration": "3 semaines"
+      },
+      "newConstruction1": {
+        "title": "Nouvelle Maison Cala d'Or",
+        "duration": "10 mois"
+      },
+      "rehabilitation1": {
+        "title": "Réhabilitation Finca",
+        "duration": "8 mois"
+      }
+    }
+  },
+  "clientPortal": {
+    "badge": "Prochainement",
+    "title": "Portail Privé",
+    "titleHighlight": "pour Clients",
+    "description": "Suivez votre chantier en temps réel depuis n'importe quel appareil. La première entreprise de construction à Majorque avec un système de suivi numérique complet.",
+    "features": {
+      "dashboard": {
+        "title": "Tableau de Bord en Temps Réel",
+        "description": "État actuel, % d'achèvement, prochaines étapes"
+      },
+      "photos": {
+        "title": "Galerie de Photos",
+        "description": "Mises à jour quotidiennes de l'avancement"
+      },
+      "documents": {
+        "title": "Documents en Ligne",
+        "description": "Contrats, factures, plans toujours accessibles"
+      },
+      "calendar": {
+        "title": "Calendrier Partagé",
+        "description": "Planification et rendez-vous avec votre chef de chantier"
+      },
+      "chat": {
+        "title": "Chat Direct",
+        "description": "Communication instantanée avec l'équipe"
+      },
+      "signature": {
+        "title": "Signature Numérique",
+        "description": "Approbation des modifications et documents en ligne"
+      }
+    },
+    "cta": "Demander un accès anticipé",
+    "availability": "Disponible pour tous les projets commencés à partir de mars 2024"
+  },
+  "contact": {
+    "badge": "Contact",
+    "title": "Parlons de",
+    "titleHighlight": "votre projet",
+    "description": "Première consultation gratuite. Devis sans engagement sous 24-48 heures.",
+    "info": {
+      "phone": "Téléphone",
+      "email": "E-mail",
+      "location": "Localisation",
+      "locationAddress": "Cala Santanyí, Majorque\nÎles Baléares, Espagne",
+      "hours": "Horaires",
+      "hoursWeekdays": "Lun - Ven: 8:00 - 18:00",
+      "hoursSaturday": "Samedis: 9:00 - 14:00"
+    },
+    "whatsapp": "Écrivez-nous sur WhatsApp",
+    "form": {
+      "name": "Prénom",
+      "namePlaceholder": "Votre prénom",
+      "surname": "Nom",
+      "surnamePlaceholder": "Votre nom",
+      "email": "E-mail",
+      "emailPlaceholder": "votre@email.com",
+      "phone": "Téléphone",
+      "phonePlaceholder": "+33 0 00 00 00 00",
+      "projectType": "Type de projet",
+      "projectTypePlaceholder": "Sélectionnez...",
+      "projectTypes": {
+        "reform": "Rénovation Complète",
+        "kitchen": "Cuisine",
+        "bathroom": "Salle de Bain",
+        "facade": "Façade",
+        "newConstruction": "Nouvelle Construction",
+        "rehabilitation": "Réhabilitation",
+        "other": "Autre"
+      },
+      "message": "Parlez-nous de votre projet",
+      "messagePlaceholder": "Décrivez ce dont vous avez besoin, localisation, délais estimés...",
+      "privacy": "J'accepte la politique de confidentialité et le traitement de mes données.",
+      "privacyLink": "politique de confidentialité",
+      "submit": "Envoyer la Demande",
+      "submitting": "Envoi en cours...",
+      "responseTime": "Réponse garantie en moins de 24 heures",
+      "successMessage": "Message envoyé! Nous vous répondrons sous 24h.",
+      "callDirect": "Ou appelez-nous directement:"
+    }
+  },
+  "footer": {
+    "description": "Construction et rénovations à Majorque avec suivi numérique. Transparence totale dans chaque projet.",
+    "services": "Services",
+    "company": "Entreprise",
+    "companyLinks": {
+      "about": "À Propos",
+      "projects": "Projets",
+      "portal": "Portail Client",
+      "blog": "Blog",
+      "contact": "Contact"
+    },
+    "newsletter": {
+      "title": "Newsletter",
+      "description": "Recevez des conseils et offres exclusives",
+      "placeholder": "votre@email.com"
+    },
+    "copyright": "Tous droits réservés.",
+    "legal": {
+      "terms": "Mentions Légales",
+      "privacy": "Confidentialité",
+      "cookies": "Cookies"
+    }
+  },
+  "common": {
+    "required": "*"
+  }
+}
